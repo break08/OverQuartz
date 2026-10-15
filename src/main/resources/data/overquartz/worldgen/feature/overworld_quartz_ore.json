@@ -1,18 +1,16 @@
 {
   "type": "minecraft:ore",
-  "config": {
-    "discard_chance_on_air_exposure": 0.0,
-    "size": 7,
-    "targets": [
-      {
-        "state": {
-          "Name": "overquartz:overworld_quartz_ore"
-        },
-        "target": {
-          "tag": "stone_ore_replaceables",
-          "predicate_type": "minecraft:tag_match"
-        }
+  "discard_chance_on_air_exposure": 0.0,
+  "size": 7,
+  "targets": [
+    {
+      "state": {
+        "id": "overquartz:overworld_quartz_ore"
+      },
+      "target": {
+        "tag": "stone_ore_replaceables",
+        "predicate_type": "minecraft:tag_match"
       }
-    ]
-  }
+    }
+  ]
 }
