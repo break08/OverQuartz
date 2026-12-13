@@ -3,7 +3,7 @@ package com.quartz.init;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.references.BlockItemId;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -36,7 +36,7 @@ public class OverQuartzBlocks {
             OverQuartzBlockItemId.OVERWORLD_QUARTZ_ORE_ID,
             Block::new,
             BlockBehaviour.Properties.of()
-                    .sound(SoundType.STONE)
+                    .sound(BlockSoundSets.STONE)
                     .strength(3f)
                     .mapColor(MapColor.STONE)
                     .instrument(NoteBlockInstrument.BASEDRUM)
@@ -47,7 +47,7 @@ public class OverQuartzBlocks {
             OverQuartzBlockItemId.DEEPSLATE_QUARTZ_ORE_ID,
             Block::new,
             BlockBehaviour.Properties.of()
-                    .sound(SoundType.DEEPSLATE)
+                    .sound(BlockSoundSets.DEEPSLATE)
                     .strength(4.5f)
                     .mapColor(MapColor.DEEPSLATE)
                     .instrument(NoteBlockInstrument.BASEDRUM)
